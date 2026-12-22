@@ -1,0 +1,11 @@
+_src_path: .
+github_repo: mcallaghan/mirror-test-gh
+gitlab_repo: maxca/mirror-test-gh
+mirror: true
+primary_host: github
+project_description: Scratch project for testing ecs-repo-template mirroring (GitHub
+    primary)
+projectname: mirror-test-gh
+python_version: '3.14'
+use_dvc: false
+use_vscode: true
